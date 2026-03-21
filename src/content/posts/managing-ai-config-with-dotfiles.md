@@ -6,8 +6,6 @@ tags: ['developer-tooling', 'ai', 'dotfiles']
 coverImage: 'https://images.unsplash.com/photo-1760199789455-49098afd02f0?w=1200&q=80'
 ---
 
-# Save Your Progress: Managing AI Config with Dotfiles
-
 You spend months on your agent setup. You write the perfect CLAUDE.md, install skills that change how you work, tweak permissions and dial in hooks until everything behaves the way you think. That's a lot of effort to leave unversioned on a single machine. One dead MacBook and it's gone.
 
 Every tool is needy about where its config lives, too. Cursor wants `.cursor/`, GitHub Copilot wants `.github/` and Claude wants `.claude/`. Windsurf, Codex, Gemini CLI and Roo Code all have their own config files, their own instruction formats and their own opinions about where things should go.

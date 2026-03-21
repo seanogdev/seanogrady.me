@@ -6,8 +6,6 @@ tags: ['developer-tooling', 'vue', 'performance', 'dead-code']
 coverImage: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=1200&q=80'
 ---
 
-# Using Static Analysis to Clean Up Vue Composables
-
 Composables in a large Vue codebase pick up return properties over the years. Some stop being used, but nobody deletes them, because you can't be sure what still depends on them. The person who wrote the code has often moved on and taken the context with them.
 
 You don't go digging through logic you didn't write without a good reason. That was true before AI tooling, and it's more true now that agents write code faster than anyone can audit it.
