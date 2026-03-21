@@ -1,7 +1,7 @@
 ---
-title: 'Dropping the Dead Weight: Migrating from Nuxt to Astro'
+title: 'Right Tool, Right Job: Migrating from Nuxt to Astro'
 date: 2026-03-21
-description: 'Why I moved my personal site from Nuxt 4 to Astro, how Vue survived the transition as islands, and what I gained by ditching the framework tax.'
+description: 'Why I moved my personal site from Nuxt 4 to Astro, how Vue survived the transition as islands, and what I gained by picking a tool built for static content.'
 tags: ['astro', 'vue', 'performance', 'developer-tooling']
 coverImage: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1200&q=80'
 ---
