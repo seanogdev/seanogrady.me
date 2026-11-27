@@ -1,7 +1,7 @@
 ---
 title: 'Bring Your Own Rules: Personal Agent Config Across Work Repos'
 date: 2026-11-27
-description: 'How I keep one set of personal Claude Code rules across a folder of work repos, using a parent AGENTS.local.md, a SessionStart hook and a private gist the agent syncs itself.'
+description: 'One set of personal Claude Code rules for every work repo, using a parent AGENTS.local.md, a SessionStart hook and a private gist the agent keeps in sync itself.'
 tags: ['developer-tooling', 'ai']
 ---
 
