@@ -1,7 +1,7 @@
 ---
 title: 'The Missing Scope: Sharing Agent Rules Across Repos'
 date: 2026-11-27
-description: 'Agent config has a scope for your machine, your team and your copy of one repo, but not for sharing your own rules across repos. I filled that gap with a SessionStart hook and a private gist.'
+description: 'The AGENTS.md world has a scope for your machine and your team, but not for sharing your own rules across repos. I filled that gap with a SessionStart hook and a private gist.'
 tags: ['developer-tooling', 'ai']
 ---
 
