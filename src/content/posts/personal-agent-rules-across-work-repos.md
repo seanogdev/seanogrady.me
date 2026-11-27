@@ -1,7 +1,7 @@
 ---
-title: 'Bring Your Own Rules: Personal Agent Config Across Work Repos'
+title: 'The Missing Scope: Personal Agent Rules Across a Group of Repos'
 date: 2026-11-27
-description: 'One set of personal Claude Code rules for every work repo, using a parent AGENTS.local.md, a SessionStart hook and a private gist the agent keeps in sync itself.'
+description: 'Agent config has a scope for your machine, your team and your copy of one repo, but not for your own rules across a group of repos. Here is how I filled that gap with a SessionStart hook and a private gist.'
 tags: ['developer-tooling', 'ai']
 ---
 
