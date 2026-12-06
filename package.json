@@ -49,11 +49,16 @@
     "*.{js,ts,vue,astro,css,md}": "oxfmt --write"
   },
   "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.26.0",
+      "onFail": "download"
+    },
     "runtime": {
       "name": "node",
-      "version": "^24.22.1",
+      "version": "26.14.0",
       "onFail": "download"
     }
   },
-  "packageManager": "pnpm@12.15.0"
+  "packageManager": "pnpm@12.26.0"
 }

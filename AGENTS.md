@@ -17,7 +17,7 @@
 - Last.fm "Now Playing" requires env vars: `LASTFM_API_KEY`, `LASTFM_USERNAME`
 - The `/api/lastfm` endpoint uses `export const prerender = false` for server-side execution
 - Vue islands need inline SVGs for icons (astro-icon only works in .astro files)
-- Keep `devEngines.runtime.version` a range. Workers Builds runs the preview deploy with `npx` on its own Node, and npm fails with `EBADDEVENGINES` on an exact version it doesn't have. pnpm still pins the exact version in the lockfile.
+- Workers Builds deploy commands must run through `pnpm exec`, not `npx`. Only pnpm installs the `devEngines` Node. `npx` runs on the build image's default Node and fails the exact pin with `EBADDEVENGINES`.
 
 ## Framework Docs
 
